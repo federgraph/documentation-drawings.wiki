@@ -45,7 +45,7 @@ find out why.
 
 ## Drawings and Elements
 
-To create a new drawing you start with defining drawing elements, in code.
+To create a new drawing you start with declaring and creating drawing elements, in code.
 
 The coordinates of a basic point element are stored a new type
 that is a union of a 3D point (TPoint3D) and a 2D point (TPointF).
@@ -61,6 +61,7 @@ This makes the whole design special, right from the start.
 - There is a big circle element.
 - There is a polyline element.
 - You can create missing elements as needed.
+- Later you can add the new elements to the library.
 
 An element has 2 or 3 parameters, the value of which can be changed with the mouse wheel.
 This is very important. You can change the drawing, the model.
