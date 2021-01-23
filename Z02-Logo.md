@@ -1,4 +1,4 @@
-The Logo drawing is similar to the Viereck drawing, just with more points and more lines.
+﻿The Logo drawing is similar to the Viereck drawing, just with more points and more lines.
 
 ![screenshot of drawing Z02](https://github.com/federgraph/documentation-drawings/blob/main/images/Z02-Logo.png)
 
@@ -45,3 +45,7 @@ This is because the drawing is done using floats (singles).
 The logo coordinates could be Integers.
 They are all laying exactly on the raster.
 This is the case only for the logo.
+
+## Home work
+
+You could play with the colors if you wanted.

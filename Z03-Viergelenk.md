@@ -76,7 +76,7 @@ and inspect how it is used in this example.
 
 - Schnitt is German slang for intersection.
 - Kreis is German slang for circle.
-- We need two intersect two circles (KK).
-- Here we use first intersection, the default.
+- We need to intersect two circles (K and K).
+- Here we use first intersection, which is the default to take.
 
 

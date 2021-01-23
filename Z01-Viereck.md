@@ -13,9 +13,9 @@ I recommend that you look at the code, because it should be pretty straight forw
 ![screenshot of drawing Z01](https://github.com/federgraph/documentation-drawings/blob/main/images/Z01-Viereck.png)
 
 - It is a 2D drawing.
-- the drawing elements do not need to be sorted.
+- The drawing elements do not need to be sorted.
 - It has a label which is not necessary.
-- The circles are used to define the corner points of the 
+- The circles are used to define the corner points of the Viereck.
 
 Note that the circle elements are the defining points in the drawing.
 
@@ -64,7 +64,7 @@ Press Esc key to reset the drawing.
   For other keyboard shortcuts see drawing Z10-Lager.
 ```
 
-I use a tool that can converts a help text from a text editor into code that fills a TStringsList ML.
+I use a tool that converts a help text from a text editor into code that fills a TStringsList ML.
 Below you an see how the help text is initialized.
 
 ```delphi
@@ -115,20 +115,20 @@ begin
 end;
 ```
 
+Help text on the drawing is entirely optional.
+
 # Home work wanted?
 
 I have never been a fan of home work,
 but I will suggest something nonetheless, because teachers are in my target group,
 and they cannot live without?
 
-But if if this kind of thing is mandatory in your environment - I suggest the following:
+So - if this kind of thing is mandatory in your environment - I suggest the following:
 
 - Morph the drawing in a triangle.
 - Delete the help text label.
 
-You do not have to add code.
 It is easier to delete code than to add code.
-Z01 is an easy example.
 
 You want more home work?
 
