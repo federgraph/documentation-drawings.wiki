@@ -18,7 +18,7 @@ You can drag points A and B to change the size of the Chart.
   Chart.WantCurve := True;
 ```
 
-Since a InitDefault method exist in the Chart class I don't have to do much.
+Since an InitDefault method exists in the Chart class I don't have to do much.
 The overloaded Compute method of the drawing merely deals with the screen size of the Chart:
 
 ```delphi
