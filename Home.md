@@ -1,17 +1,18 @@
 ﻿# Documentation Drawings
 
 It happend some day last year (2020), perhaps too late,
-that I decided how I wanted to do the documentation drawings for my Delphi projects.
+that I decided how I wanted to do the documentation drawings for one of my Delphi projects.
 
-I just came up with the always new idea of hiding drawing details of a drawing element in a class,
-in an object oriented way which also caters for the necessary caption.
+So I came up with the always new idea of hiding drawing details of a drawing element in a class,
+in an object oriented way which also caters for the caption of an element.
 
 So far I could not come up with a better name for the project than 'documentation drawings'.
 
-The drawing elements have an alphanumeric text attached to them,
-the combination of the elements will be a documentation drawing,
-the elements should NOT be called Alphaments,
-so what should be the name of the project?
+- The drawing elements have an alphanumeric text attached to them,
+- the combination of the elements will be a documentation drawing,
+- the elements should NOT be called Alphaments.
+
+So what should the name of the project be?
 
 ## What it is Not
 
@@ -27,6 +28,7 @@ so what should be the name of the project?
 - An application with a viewer for the drawings.
 - A place for a small number of included example drawings.
 
+ How to use it:
 - You will create your own drawings.
 - You will need to create the drawing elements that you also need.
 - You can start with the provided UI, and improve on that later.
@@ -58,11 +60,11 @@ This makes the whole design special, right from the start.
 - A line element will reference two point elements.
 - There is a big circle element.
 - There is a polyline element.
-- You can create any missing elements as needed.
+- You can create missing elements as needed.
 
 An element has 2 or 3 parameters, the value of which can be changed with the mouse wheel.
-This is very important. You can change the drawing - the model if you like.
-The drawing is interactive (live) because of the parameters of key elements.
+This is very important. You can change the drawing, the model.
+The drawing is interactive because of the parameters of key elements.
 
 - Each element can be selected for manipulation via an item in a list view or list box.
 - The typical number of elements in a drawing is expected to be less than 30.
@@ -94,7 +96,7 @@ The list view of available drawings can be removed from the UI with a conditiona
 I have created the documentation drawing code as part of the RiggVar project which is available in FMX, VCL, and LCL flavors.
 You find the VLC or LCL version over there.
 
-I don't know how to do hdpi scaling properly in in VCL or LCL.
+I don't know how to do hdpi scaling properly in VCL or LCL.
 The good thing here is that at least I have a good solution for FMX.
 
 The FMX TCanvas does antialiasing out of the box.
@@ -130,8 +132,8 @@ While the details are hidden in the *generic form and library unit*, I am not so
 For example - when I change the fix point of the drawing (the center of future rotations) -
 I want to continue with the incremental rotations as if nothing happened,
 as if all previous incremental rotations had happend around the new fix point.
-It this turns out to be a real problem, you could just replace it whole sale.
-The actual drawings should not be affected.
+If this turns out to be a real problem, you could just replace it whole sale.
+Existing drawings should not be affected.
 
 An item in the list view of elements, from which you select the current element to manipulate,
 may not give enough information about the element it represents.
@@ -141,7 +143,7 @@ It may not be clear enough which elements are the key elements that the user is 
 - For some elements I have indicated that these are computed elements.
 - For other elements there is no clue given, not yet.
  
-Code for all the examples in the list of drawings are loaded into memory when a list is filled.
+Code for all the examples in the list of drawings is loaded into memory when a list is filled.
 But there is only one drawing active and displayed at a time.
 This may be seen as a waste of memory.
 - It should not be too difficult to improve on that.
@@ -152,7 +154,7 @@ I have not tested on any other platform that Windows 10.
 
 ## Work to do 
 
-You can start using the documentation drawing project to do one drawing only,
+You can start using the documentation drawings project to do one drawing only,
 the one which you want to test out interactively.
 
 I assume that you have the *computation* already and will do this:
