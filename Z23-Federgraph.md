@@ -1,6 +1,6 @@
 A Federgraph example is mandatory.
 
-![screenshot of drawing Z22](https://github.com/federgraph/documentation-drawings/blob/main/images/Z22-Federgraph.png)
+![screenshot of drawing Z23](https://github.com/federgraph/documentation-drawings/blob/main/images/Z23-Federgraph.png)
 
 ## Home work
 
