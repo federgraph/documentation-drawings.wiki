@@ -1,4 +1,4 @@
-![screenshot of drawing Z05](https://github.com/federgraph/documentation-drawings/blob/main/images/Z04-Tetraeder.png)
+﻿![screenshot of drawing Z05](https://github.com/federgraph/documentation-drawings/blob/main/images/Z05-TestRigg.png)
 
 Explore the code and compare it to the Tetraeder example.
 
