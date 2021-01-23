@@ -15,7 +15,7 @@ One end of the Line will be drawn as a **Festlager** and the other end as a **Lo
 
 I expect that you will need your own special elements.
 
-![screenshot of drawing Z10](https://github.com/federgraph/documentation-drawings/blob/main/images/images/Z10-Lager.png)
+![screenshot of drawing Z10](https://github.com/federgraph/documentation-drawings/blob/main/images/Z10-Lager.png)
 
 Since there is not much need for special help in this example I have used the free space to show some keyboard shortcuts.
 
