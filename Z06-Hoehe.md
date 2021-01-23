@@ -1,5 +1,3 @@
-# Z06 Höhe
-
 Höhe is German slang for height, here the height in a triangle.
 
 It is an example of a computation that needs testing.
@@ -9,16 +7,16 @@ It is an example of a computation that needs testing.
 - The drawing is based on the Circles (points).
 - The lines are connecting the dots to form a triangle.
 - The foot point of the height is Circle D, a computed element.
-- The caption of element D is hidden by default.
+- The caption of element D is hidden.
 - Line h between points (Circles) A and D is the height.
-- You can change both the length of a Line or the position of a Circle.
-- The computed values updates automatically, of course.
+- You can change the length of a Line or the position of a Circle.
+- The computed values update automatically, of course.
 
-Note that 3D rotations are enabled for the drawing.
-This is not necessary for the main purpose of the drawing,
-but the relative simplicity of the drawing makes s a good one for testing out the view transformations.
+Note that 3D rotations are enabled for this drawing.
+This is not necessary for the triangle height drawing,
+but the relative simplicity of the drawing makes s a good candidate for testing out the view transformations.
 
-- You can always reset the drawing with reset button click or keyboard shortcut for the reset operation.
+- You can always reset the drawing with **Reset**, through button click or keyboard shortcut.
 
 # Home work
 

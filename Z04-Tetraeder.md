@@ -1,6 +1,4 @@
-# Z04 Tetraeder
-
-A Tetraeder is a tetrahedron of course.
+﻿A Tetraeder is a tetrahedron of course.
 
 This example is similar to the Viereck example, except that it is in 3D.
 
