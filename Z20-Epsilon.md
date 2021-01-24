@@ -2,20 +2,19 @@ This drawing uses two instances of the Chart element.
 
 ![screenshot of drawing Z20](https://github.com/federgraph/documentation-drawings/blob/main/images/Z20-Epsilon.png)
 
-Actually it is a test for the TSchnittKK class.
+But actually, the drawing is a test for the TSchnittKK class.
 
 What is tested is a scenario where the center points of two circles with the same radius are almost identical,
-different only by a small value,
-similar to Epsilon,
-a small values used when comparing two floating point values.
+the distance between them is a small value,
+similar to Epsilon - a small value used when comparing two floating point values.
 
-I computer the intersection points and monitor SchnittPunkt 1.
+I compute the intersection points and monitor SchnittPunkt 1.
 The x value is plotted in one of the Chart elements,
 and the y value in the other Chart element,
 you see two curves.
 
-Thes example has been built on top of Z13-SchnittKK.
-You can play with M1 and M2, but these do not have any influence on the Charts.
+The example has been built on top of Z13-SchnittKK.
+You can still manipulate the position of M1 and M2, but M1 and M2 do not influence the curves you see.
 
 > The data for the chart is computed using an instance of the TRggSchnittKK that is part of the TRggDrawingKK class.
 
@@ -28,7 +27,6 @@ You can play with M1 and M2, but these do not have any influence on the Charts.
     destructor Destroy; override;
   end;
 ```
-
 ## Home work
 
 - Find the TRggDrawingKK class in the library unit.
@@ -36,3 +34,5 @@ You can play with M1 and M2, but these do not have any influence on the Charts.
 - Play with Parameter Abstand (distance).
 - Interpret the Chart curves for distance = 0.
 - Convince yourself the parameter Range should not be negative.
+- Suggest a better name for the drawing.
+- Remove unnecessary stuff.

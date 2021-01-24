@@ -3,7 +3,7 @@
 It happend some day last year (2020), perhaps too late,
 that I decided how I wanted to do the documentation drawings for one of my Delphi projects.
 
-So I came up with the always new idea of hiding drawing details of a drawing element in a class,
+I came up with the always new idea of hiding drawing details of a drawing element in a class,
 in an object oriented way which also caters for the caption of an element.
 
 So far I could not come up with a better name for the project than 'documentation drawings'.
@@ -28,10 +28,13 @@ So what should the name of the project be?
 - An application with a viewer for the drawings.
 - A place for a small number of included example drawings.
 
- How to use it:
+## How to use it
+
 - You will create your own drawings.
 - You will need to create the drawing elements that you also need.
 - You can start with the provided UI, and improve on that later.
+
+## The purpose
 
 The intention was to make it easy for myself to finally create the missing documentation drawings for my project.
 
@@ -50,6 +53,31 @@ To create a new drawing you start with declaring and creating drawing elements, 
 The coordinates of a basic point element are stored a new type
 that is a union of a 3D point (TPoint3D) and a 2D point (TPointF).
 This makes the whole design special, right from the start.
+
+```delphi
+  TRggPoint3D = record
+    function Rotate(const AAngle: Single): TRggPoint3D;
+    function Angle(const APoint: TRggPoint3D): single;
+    function Length: single;
+    function Normalize: TRggPoint3D;
+    function Distance(const APoint: TRggPoint3D): single;
+    class function Zero: TRggPoint3D; static;
+
+    class operator Add(const APoint1, APoint2: TRggPoint3D): TRggPoint3D;
+    class operator Subtract(const APoint1, APoint2: TRggPoint3D): TRggPoint3D;
+
+    case Integer of
+      0: (X: single;
+          Y: single;
+          Z: single;);
+      1: (C: TPoint3D);
+      2: (P: TPointF;
+          T: single;);
+      3: (V: TVectorArray;);
+  end;
+
+  TRggPoly = array of TRggPoint3D;
+```
 
 - A drawing represents a computation to be documented.
 - A drawing is assembled from reusable elements.
@@ -128,13 +156,10 @@ There are a few known problems, I will list them in paragraphs.
 
 I have an opinion about how the transformations (rotations, panning and zooming) should be done.
 This may turn out to be a problem because it might be seen as unusual.
-The real problem is that my approach to do rotations (unconstrained around 3 axis) leads to some extra complexity.
-While the details are hidden in the *generic form and library unit*, I am not so happy about the complexity.
+In addition, my approach to the rotations (unconstrained around 3 axis) leads to some extra complexity.
 For example - when I change the fix point of the drawing (the center of future rotations) -
-I want to continue with the incremental rotations as if nothing happened,
-as if all previous incremental rotations had happend around the new fix point.
-If this turns out to be a real problem, you could just replace it whole sale.
-Existing drawings should not be affected.
+I want to continue seamlessly with the incremental rotations,
+as if previous incremental rotations had happend around the new fix point.
 
 An item in the list view of elements, from which you select the current element to manipulate,
 may not give enough information about the element it represents.
@@ -150,8 +175,6 @@ This may be seen as a waste of memory.
 - It should not be too difficult to improve on that.
 - Is is only expected to become an issue if you put a lot of samples in the list.
 - You could have multiple smaller lists and swap them in and out.
-
-I have not tested on any other platform that Windows 10.
 
 ## Work to do 
 

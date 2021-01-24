@@ -17,11 +17,11 @@ Bewegen Sie die Mittelpunkte und beobachten Sie die Schnittpunkte,
   ziehen mit der Maus ist wahrscheinlich am einfachsten.
 ```
 
-A Bemerkung is an Explanation.
+> Bemerkung = Explanation
 
 ## Home work
 
 - Find out about the watches.
 - Improve (localize) the text of the sample.
 
-It is possible to use label elements to put out some debugging values.
+Label elements can be used to put (print) out debug values, or *watches*.

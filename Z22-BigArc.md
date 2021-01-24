@@ -2,7 +2,16 @@
 
 ![screenshot of drawing Z22](https://github.com/federgraph/documentation-drawings/blob/main/images/Z22-BigArc.png)
 
-You will use the big arc element to show the thing that you used to create with hard ware compasses (Zirkel).
+You can use the big arc element as a replacement for the hardware compasses (Zirkel) I have used in the past.
+
+```delphi
+ Arc := TRggBigArc.Create('C');
+  Arc.Point1 := A;
+  Arc.Point2 := B;
+  Arc.StrokeThickness := 1;
+  Arc.StrokeColor := TRggColors.Plum;
+  Add(Arc);
+```
 
 ## Home work
 

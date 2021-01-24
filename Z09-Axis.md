@@ -2,7 +2,7 @@ The axis example is a 3D example which serves the purpose of testing out 3D rota
 
 ![screenshot of drawing Z09](https://github.com/federgraph/documentation-drawings/blob/main/images/Z09-Axis.png)
 
-In the picture you can see 16 generic buttons, to the right of button Reset.
+In the picture you can see 16 generic buttons.
 
 ```delphi
 procedure TRggDrawingZ09.InitButtons(BG: TRggButtonGroup);
@@ -42,16 +42,11 @@ It is up to you to configure a button click event handler method for any or each
 
 The buttons exist as part of the user interface (the form) and will be reset to the default caption with no event handler assigned if you select another drawing.
 
-You can use the buttons any way you like.
-A drawing can have button, but no more than 16.
+This example can be used to see how buttons can be configured for the drawing.
 
-While the example can be used to see how button can be configured.
-
-Note that it is not easy to understand how the 3D rotations are actually done.
-I am using a matrix to do the rotation.
-I do not know what your background is a a reader of the wiki,
-and I appreciate that this is out of scope for an explanation,
-but the details are in the code of the library - if you want to look this up.
+I can see that it is not easy to understand how the 3D rotations are actually done.
+I am using a matrix to do the rotations.
+The details are in the code of the main form and library unit.
 
 ## Home work
 
@@ -62,6 +57,6 @@ just in case you will come up with a useful use case in the future.
 - Rotate the graph with the mouse.
 - Repeat with right mouse button down.
 - Reset the sample and rotate again.
-- Use the sample on a touch screen device without mouse.
+- Do it without a mouse, on a touch screen device or by using a touch pad.
 
 Learn how to rotate a 3D graph. Stop if you know how.

@@ -14,13 +14,13 @@ This drawing has two computed points (**B** and **C**).
   C.MP2 := B;
 ```
 
-Imagine that you use compasses to construct first point B and then point C.
+Imagine that you use compasses to construct point B and C.
 
 ![screenshot of drawing Z03](https://github.com/federgraph/documentation-drawings/blob/main/images/Z03-Viergelenk.png)
 
 Note that there is a Line A0A, but no Line AB.
 A TSchnittKKCircle element is a special circle element which computes the coordinates of the intersections of two circles.
-You can specify which intersection you want to use, when there are two.
+You can specify which intersection you want to use.
 The TSchnittKKCircle element will draw a circle and two lines.
 
 ```delphi
@@ -64,10 +64,10 @@ The TSchnittKKCircle element will draw a circle and two lines.
 
 > The Viergelenk is an advanced example.
 
-Do not forget that you can scroll the mouse wheel to change angle Phi - when
-RotaLine A0A is selected.
+Do not forget that you can scroll the mouse wheel to change angle Phi,
+when RotaLine A0A is selected.
 
-Also watch what happens when you select Arc Phi and change it, surprised?
+Watch what happens when you select Arc Phi and change it, surprised?
 
 ## Home work
 

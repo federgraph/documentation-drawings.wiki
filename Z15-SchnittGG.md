@@ -10,5 +10,5 @@ While TSchnittKK is a built in class the code for the computation of SchnittGG i
 This drawing shows how the intersection between two Lines can be computed.
 Otherwise there is nothing new in this sample.
 
-The help text Label and the computed intersection point (Circle S) do not respond to mouse wheel scrolling,
+The help text Label and the computed intersection point (Circle S) do not respond to mouse wheel scrolling;
 all other elements (Lines and Circles) do.

@@ -1,14 +1,15 @@
 This sample is about splitting a force vector into components somehow.
-It is a sample which I need im my other application.
+It is a sample which I wanted for my other application.
 
 Here it is the first sample that uses Param elements.
 
-The idea is as always that you select a parameter (element) from the list and change it interactively.
-In the image below the selected element is Param Force F and it is displayed as a yellow bar with navy color line on top of it which represents the current value.
+The idea is - as always - that you select a parameter (element) from the list and change it interactively.
+In the image below the selected element is **Param Force F** and it is displayed as a yellow bar.
+If you look hard you can see a blue line (color navy) on top of it, which represents the current value.
+Note that the length of this thin blue line in front of the thick yellow bar will change
+as the value of the current parameter element changes.
 
-In order to display the value as text you would add an extra label.
-
-When you scroll the wheel of the mouse while the Param element is selected, you can see how the drawing updates.
+> Watch how the drawing updates when you scroll the wheel of the mouse while the Param element is selected.
 
 ![screenshot of drawing Z14](https://github.com/federgraph/documentation-drawings/blob/main/images/Z14-SplitF.png)
 
@@ -17,6 +18,8 @@ This is especially useful if that value does not have a direct visual representa
 You can define as many parameters as you need.
 
 I am not going to explain the drawing in detail.
+
+I should explain how parameters are set up in more detail.
 
 ## Home work
 

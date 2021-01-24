@@ -7,16 +7,21 @@ because I do not keep absolute rotation angles.
 
 ![screenshot of drawing Z21](https://github.com/federgraph/documentation-drawings/blob/main/images/Z21-Rotations.png)
 
-When you click on button 8 then I do this:
-- Compute the Euler angles which are absolute angles.
-- Reset the transformation.
-- Rebuild the matrix from absolute angles.
+When you click on button 8 the following happens:
+- Euler angles are computed from the matrix components.
+- The transformation matrix is reset to Identity.
+- The matrix is then rebuilt from absolute angles (Euler Angles).
 
-The result of the button click on button 8 should be invisible.
-I mean the graph should not jump away.
-It should stay put where it is.
+The result of the button click should be invisible,
+the graph should not jump away,
+it should stay put where it is,
+you may think that nothing happend,
+but this is the expected,
+you should be alarmed if something visible happens.
 
-This is more difficult than it sounds and this sample serves the purpose of testing this out.
+First you rotate the graph, then you click on the button and watch that nothing happens.
+Sounds boring and tedious?
+I think it is quite effective.
 
 ```delphi
 procedure TRggDrawingZ21.Btn8Click(Sender: TObject);
@@ -49,3 +54,7 @@ In the meantime you should be glad that can safely skip this example.
 Study the next example and be done.
 
 ( Ignore my advise if you want to dig deeper into the mud than necessary. )
+
+( Do you have a better test? )
+
+( What kind of home work should I have suggested? )

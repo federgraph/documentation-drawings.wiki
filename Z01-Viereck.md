@@ -4,40 +4,62 @@ I do not intend to do more than 99 example drawings.
 A Viereck is a quadrilateral, correct me if I am wrong.
 
 There are no computed elements in this drawing.
-I do intend to make a drawing that is a basic four bar linkage later which will look similar, but which will have some computed elements.
-So it is nice that we start with a basic example.
+It is nice that we start with a basic example.
+Later I intend to make a drawing that is a basic four bar linkage which will look similar, but which will have some computed elements.
 
 There is not much to say about  **Z01**.
-I recommend that you look at the code, because it should be pretty straight forward to figure out how it works.
+I recommend that you look at the code, it should be pretty straight forward to figure out how it works.
 
 ![screenshot of drawing Z01](https://github.com/federgraph/documentation-drawings/blob/main/images/Z01-Viereck.png)
 
-- It is a 2D drawing.
+- Z01 is a 2D drawing.
 - The drawing elements do not need to be sorted.
 - It has a label which is not necessary.
-- The circles are used to define the corner points of the Viereck.
-
-Note that the circle elements are the defining points in the drawing.
-
+- Circle elements are used to define the corner points of the Viereck.
 - You can change the position of a Circle.
-- Overridden method **InitDefaultPos** is called when you reset the drawing.
 
-The Line elements connect the *dots* by referencing two circle elements.
-Note that through the parameters of a Line you do manipulate the second point of the line.
+Elements need to be created and added to the drawing.
+The order of adding elements determines the position in the list of drawing elements.
+In the code and in the image above you can see that 
+the Circle elements are created before the Line elements, but added to the drawing after the Line elements.
 
 ```delphi
+  { this snippet is from the constructor of the drawing }
+
+  A0 := TRggCircle.Create('A0');
+  A0.StrokeColor := TRggColors.Orangered;
+
+  B0 := TRggCircle.Create('B0');
+  B0.StrokeColor := TRggColors.Blue;
+
   L := TRggLine.Create('A0B0');
   L.StrokeColor := TRggColors.Gray;
   L.Point1 := A0;
   L.Point2 := B0;
   Add(L);
 ```
-Elements need to be created and added to the drawing.
-The order of adding elements determines the position in the list of drawing elements.
-In the code and in the image above you can see that 
-the Circle elements are created before the Line elements, but added to the drawing after the Line elements.
 
-These documentation drawings do not have many elements.
+A Circle element - an instance of the TRggCircle class - is a point or a *dot* with coordinates.
+
+The Line elements connect the *dots* by referencing two Circle elements.
+Note that through the parameters of a Line you do manipulate the second point of the Line.
+
+Overridden method **InitDefaultPos** is called when you reset the drawing.
+You find it in the code, in the GitHub repository, in the source code file for the drawing.
+It is a good place to specify the initial coordinate values of the Circle elements.
+
+```delphi
+procedure TRggDrawingZ01.InitDefaultPos;
+begin
+  A0.Center.X := 100;
+  A0.Center.Y := 400;
+  A0.Center.Z := 0;
+
+  { similar for B0, A, B}
+end;
+```
+
+Documentation drawings do not have many elements.
 When you create a drawing you will need to be clear about the structure of the drawing of course,
 but you do not need to know how it will be drawn to the *canvas*.
 
@@ -56,7 +78,7 @@ Change Param 2 with Shift-Wheel.
   Make sure the mouse is over the drawing when you wheel.
 
 A Circle element can be moved in x and y direction.
- A Line element maps length and angle to params 1 and 2.
+A Line element maps length and angle to params 1 and 2.
 
 Drag a Selected circle with the mouse.
 
@@ -64,8 +86,8 @@ Press Esc key to reset the drawing.
   For other keyboard shortcuts see drawing Z10-Lager.
 ```
 
-I use a tool that converts a help text from a text editor into code that fills a TStringsList ML.
-Below you an see how the help text is initialized.
+I use a tool to convert help text taken from a text editor into code that fills a TStringList.
+Below you an see how the help text is initialized in the samples.
 
 ```delphi
 type
