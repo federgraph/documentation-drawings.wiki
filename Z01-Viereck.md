@@ -202,7 +202,7 @@ and they cannot live without?
 
 So - if this kind of thing is mandatory in your environment - I suggest the following:
 
-- Morph the drawing in a triangle.
+- Morph the drawing into a triangle.
 - Delete the help text label.
 
 It is easier to delete code than to add code.

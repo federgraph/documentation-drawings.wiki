@@ -102,9 +102,9 @@ The drawing is interactive because of the parameters of key elements.
 Not only can you change the model, the documentation drawing project supports view transformations.
 
 - A point element stores original and transformed versions of itself.
-- Endless rotations around 3 axis are be supported.
+- Endless rotations around 3 axis are supported.
 - 3D Rotations can be enabled for a drawing if it makes sense.
-- Rotations are be incremental.
+- Rotations are incremental.
 - Panning and zooming is also supported.
 
 ## Good things
@@ -123,7 +123,8 @@ If you only want one drawing, then you can put this drawing as the only drawing 
 The list view of available drawings can be removed from the UI with a conditional define in FormDrawing.
 
 I have created the documentation drawing code as part of the RiggVar project which is available in FMX, VCL, and LCL flavors.
-You find the VLC or LCL version over there.
+The FMX version is very similar.
+You should look for the VLC or LCL version in the corresponding RiggVar repositories.
 
 I don't know how to do hdpi scaling properly in VCL or LCL.
 The good thing here is that at least I have a good solution for FMX.
@@ -132,13 +133,13 @@ The FMX TCanvas does antialiasing out of the box.
 
 I assume a situation where you have optimized drawing code for your most important drawings already,
 and it is *just* that not many users know which element is which.
-The good thing here is that you can build a *documentation drawing sibling* for it very quick.
+The good thing here is that you may be able to build a *documentation drawing sibling* very quick.
 
 Students see drawings - together with computations - all the time,
 in the text books of mathematics or physics classes.
 A computation without a drawing is almost unimaginable.
 What has not been readily available (in my time at school) was the related computer program.
-All good things are three - the drawing, the computation, the test program.
+All good things are three - the drawing, the computation, and the test program.
 
 I may rewrite the *documentation drawings* in other programming languages,
 but the good news is that I have it in Delphi already,
@@ -168,9 +169,9 @@ I tried to indent unimportant elements, but I do not filter them out.
 There is only one drawing active and displayed at a time.
 But all examples in the list of drawings are instantiated (loaded into memory) when a list is filled.
 This may be seen as a waste of memory.
-- It should not be too difficult to improve on that.
-- Is is only expected to become an issue if you put a lot of samples in the list.
-- You could have multiple smaller lists and swap them in and out.
+It should not be too difficult to improve on that.
+Is is only expected to become an issue if you put a lot of samples in the list.
+You could have multiple smaller lists and swap them in and out.
 
 ## Work to do 
 
@@ -186,5 +187,6 @@ I assume that you have the *computation* ready and will do this:
 I myself have also work to do:
 Convert the two big folders filled with handmade drawings and related computations, from the Eighties.
 The result of my *home work* will not be published here.
-But I will probably integrate then improvements to the *library* code.
+But I will probably merge then improvements of the *library* code.
+
 Please note that I am slow, and you may be much faster!
