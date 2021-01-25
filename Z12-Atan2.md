@@ -1,4 +1,4 @@
-﻿You move point C (Circle C) and watch the angle alpha (Arc alpha) as well as the content of the topmost label.
+﻿You move point C (Circle C) and watch angle alpha (Arc alpha) as well as the content of the topmost label.
 
 Testing out Atan instead of Atan2 is also possible,
 just pass a different parameter to the constructor when you register the sample.
@@ -18,9 +18,9 @@ Before using Atan or Atan2 functions in your own code it helps to make yourself 
 or what the difference between them is.
 This can be done interactively in a documentation drawing.
 
-The Atan2 function is a built in function from unit System.Math.
+The Atan and Atan2 function are a built in function from unit System.Math.
 Documentation drawings were created to test my very own functions,
-but can be used to test built in functions.
+but can be used to test built in functions too.
 
 In the picture below - can you say if this a plot of Atan or Atan2 ?
 

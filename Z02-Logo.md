@@ -43,8 +43,7 @@ end;
 Single precision floating point values are used to specify coordinates.
 This is because the drawing is done using floats (singles).
 The logo coordinates could be Integers.
-They are all laying exactly on the raster.
-This is the case only for the logo.
+They are all laying on the raster.
 
 ## Home work
 

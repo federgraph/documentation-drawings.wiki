@@ -4,4 +4,4 @@ This is a complex example from the RiggVar application.
 
 To be explained later.
 
-Note that three custom button have been configured to switch between the enum values of AngleMode.
+Note that three custom buttons have been configured to switch between the enum values of AngleMode.

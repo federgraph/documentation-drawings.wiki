@@ -2,7 +2,7 @@
 
 ![screenshot of drawing Z22](https://github.com/federgraph/documentation-drawings/blob/main/images/Z22-BigArc.png)
 
-You can use the big arc element as a replacement for the hardware compasses (Zirkel) I have used in the past.
+You can use the big arc element as a replacement for the hardware compasses (Zirkel) when I was younger.
 
 ```delphi
  Arc := TRggBigArc.Create('C');

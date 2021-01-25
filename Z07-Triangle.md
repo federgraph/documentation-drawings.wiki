@@ -6,13 +6,14 @@ Try and improve the colors for the dark mode.
 
 Note that I have used TRggColor as the type for the colors.
 This is mainly because there will be multiple implementations of the documentation drawing code,
-for different platforms like FMX, VCL and LCC.
+for different platforms like FMX, VCL and LCL.
 The colors used to draw to the canvas of the platform are different.
 I wanted or needed to abstract the sample code from the actual colors used,
 so that I do not get unnecessary noise when comparing examples.
 
-I need to compare the *same* examples between platforms.
-They are not actually the same, just *semantically*.
+I need to compare the same examples between platforms.
+They are not actually the same, but should be comparable,
+so that I can merge any improvements between them.
 
 > I am using a good diff tool to do the diff.
 

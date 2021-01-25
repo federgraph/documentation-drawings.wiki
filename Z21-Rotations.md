@@ -46,8 +46,8 @@ begin
   TH.Rotation := TPoint3D.Zero;
 end;
 ```
-when there is a problem with the transformations I will come back here and test.
-In the meantime you should be glad that can safely skip this example.
+When there is a problem with the transformations I will come back here and retest.
+In the meantime you should be glad that you can safely skip the example.
 
 ## Home Work
 
@@ -58,3 +58,7 @@ Study the next example and be done.
 ( Do you have a better test? )
 
 ( What kind of home work should I have suggested? )
+
+You could look up the term **Euler angles** on Wikipedia.
+I have been very sloppy in my wording in this wiki topic.
+I am actually using Tait-Bryan angles instead of Proper Euler angles.

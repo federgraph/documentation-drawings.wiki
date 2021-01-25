@@ -40,7 +40,7 @@ The intention was to make it easy for myself to finally create the missing docum
 
 At home I still have two folders full of old drawings, together with *paper and pencil computations*.
 I intend to rescue the *knowledge* and convert some of them into live drawings.
-I want to have less projects and more drawings.
+I want to have fewer projects and more drawings.
 This should be fun.
 The purpose of this project is to ensure that it will be fun.
 I intend to be proud of the result when it will be finished and the good news is that I do not have to work hard for it,
@@ -50,7 +50,7 @@ find out why.
 
 To create a new drawing you start with declaring and creating drawing elements, in code.
 
-The coordinates of a basic point element are stored a new type
+The coordinates of a basic point element are stored in a new type
 that is a union of a 3D point (TPoint3D) and a 2D point (TPointF).
 This makes the whole design special, right from the start.
 
@@ -102,18 +102,18 @@ The drawing is interactive because of the parameters of key elements.
 Not only can you change the model, the documentation drawing project supports view transformations.
 
 - A point element stores original and transformed versions of itself.
-- Endless rotations around 3 axis *should* be supported.
+- Endless rotations around 3 axis are be supported.
 - 3D Rotations can be enabled for a drawing if it makes sense.
-- Rotations will be incremental.
-- Panning and zooming should also be supported.
+- Rotations are be incremental.
+- Panning and zooming is also supported.
 
 ## Good things
 
 A touch screen device or a computer without mouse is supported.
 
-A number of example drawings are included.
+Example drawings are included.
 
-The project has only one form - the main form of the project - called FormDrawing.
+The project has only one *form* - the main form of the project - called FormDrawing.
 It is *generic*, you do not have to change it, but you can.
 
 The project has only one *library* unit.
@@ -130,18 +130,15 @@ The good thing here is that at least I have a good solution for FMX.
 
 The FMX TCanvas does antialiasing out of the box.
 
-I assume that you have optimized drawing code for your most important drawings already,
+I assume a situation where you have optimized drawing code for your most important drawings already,
 and it is *just* that not many users know which element is which.
-The good thing here is that you can build a documentation drawing for it very quick.
+The good thing here is that you can build a *documentation drawing sibling* for it very quick.
 
 Students see drawings - together with computations - all the time,
-in the text books of mathematics or physics classes,
-a computation without a drawing is almost unimaginable.
+in the text books of mathematics or physics classes.
+A computation without a drawing is almost unimaginable.
 What has not been readily available (in my time at school) was the related computer program.
 All good things are three - the drawing, the computation, the test program.
-
-As a developer I like my own approach to the problem.
-It lets me reuse existing code.
 
 I may rewrite the *documentation drawings* in other programming languages,
 but the good news is that I have it in Delphi already,
@@ -164,13 +161,12 @@ as if previous incremental rotations had happend around the new fix point.
 An item in the list view of elements, from which you select the current element to manipulate,
 may not give enough information about the element it represents.
 It may not be clear enough which elements are the key elements that the user is supposed to change.
-- There are computed elements which can be selected while it does not make much sense to do so.
-- The computation that runs when you change a parameter may override the change just made.
-- For some elements I have indicated that these are computed elements.
-- For other elements there is no clue given, not yet.
+There are computed elements which can be selected while it does not make much sense to do so.
+The computation that runs when you change a parameter may override the change just made.
+I tried to indent unimportant elements, but I do not filter them out.
  
-Code for all the examples in the list of drawings is loaded into memory when a list is filled.
-But there is only one drawing active and displayed at a time.
+There is only one drawing active and displayed at a time.
+But all examples in the list of drawings are instantiated (loaded into memory) when a list is filled.
 This may be seen as a waste of memory.
 - It should not be too difficult to improve on that.
 - Is is only expected to become an issue if you put a lot of samples in the list.
@@ -181,11 +177,14 @@ This may be seen as a waste of memory.
 You can start using the documentation drawings project to do one drawing only,
 the one which you want to test out interactively.
 
-I assume that you have the *computation* already and will do this:
+I assume that you have the *computation* ready and will do this:
 - Look at the examples.
-- Find and use the new drawing template, which already exists as a file.
-- Define your elements in code and link them.
-- When finished, save as a new drawing and restore the template.
+- Find and use the *new drawing* template which already exists as a file.
+- Define your elements in code and link them up.
+- When finished, save as a new drawing, register the new drawing, and revert the template.
 
-I myself have also work to do: There are two folders filled with handmade drawings and related computations, from the Eighties.
-The result of my *home work* will not be published here, but some improvements to the *library* code may be.
+I myself have also work to do:
+Convert the two big folders filled with handmade drawings and related computations, from the Eighties.
+The result of my *home work* will not be published here.
+But I will probably integrate then improvements to the *library* code.
+Please note that I am slow, and you may be much faster!

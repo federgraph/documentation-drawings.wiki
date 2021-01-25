@@ -1,8 +1,10 @@
-The sine function is used to demo the Chart element.
+The sine function is used here to demo the Chart element.
+
+The Chart is a polyline which appears inside a box. The box can be placed arbitrarily and resized.
 
 ![screenshot of drawing Z19](https://github.com/federgraph/documentation-drawings/blob/main/images/Z19-Chart.png)
 
-You can drag points A and B to change the size of the Chart.
+You can drag points A and B to change the position and size of the Chart.
 
 ```delphi
   Chart := TRggChart.Create;
@@ -18,7 +20,7 @@ You can drag points A and B to change the size of the Chart.
   Chart.WantCurve := True;
 ```
 
-Since an InitDefault method exists in the Chart class I don't have to do much.
+Since an InitDefault method exists in the TRggChart class I don't have to do much.
 The overloaded Compute method of the drawing merely deals with the screen size of the Chart:
 
 ```delphi

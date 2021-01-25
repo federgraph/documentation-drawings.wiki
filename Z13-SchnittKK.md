@@ -24,4 +24,4 @@ Bewegen Sie die Mittelpunkte und beobachten Sie die Schnittpunkte,
 - Find out about the watches.
 - Improve (localize) the text of the sample.
 
-Label elements can be used to put (print) out debug values, or *watches*.
+Label elements can be used to put out (print) debug values, or *watches*.
