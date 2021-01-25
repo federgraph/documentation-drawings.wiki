@@ -28,3 +28,75 @@ In the picture below - can you say if this a plot of Atan or Atan2 ?
 
 The picture above is a screenshot of the Federgraph application.
 In the *Federgraph* application you can edit and compile shader code for a plot like this.
+
+```cpp
+cbuffer VSConsts: register(b0)
+{
+  float4x4 MVPMatrix;
+
+  float3 P1;
+  float Divi1;
+  float3 P2;
+  float Divi2;
+  float3 P3;
+  float Divi3;
+  float3 P4;
+  float Divi4;
+
+  float4 ParamL;
+  float4 ParamK;
+  float4 OptioM;
+  float4 TE;
+
+  float4 MP01;
+  float4 MP02;
+  float4 MP03;
+  float4 MP04;
+}
+
+struct VSInput
+{
+  float3 Pos: POSITION;
+};
+
+struct VSOutput
+{
+  float4 Pos: SV_POSITION;
+  float2 Tex: TEXCOORD;
+};
+
+VSOutput VSMain(VSInput input)
+{
+  VSOutput o;
+  float OffsetX = MP01.x;
+  float OffsetY = MP01.y;
+  float OffsetZ = MP01.z;
+  float RangeX = MP02.w;
+  float RangeY = MP03.w;
+
+  float x, y, z;
+  x = RangeX * input.Pos.x + OffsetX;
+  y = RangeY * input.Pos.y + OffsetY;
+  z = atan2(x, y) * 10 - OffsetZ;
+
+  float4 p = float4(x, y, z, 1.0);
+
+  float te1 = TE.x;
+  float te2 = TE.y;
+
+  o.Tex.x = (input.Pos.x + te1) / te2;
+  o.Tex.y = (z + te1) / te2;
+
+  o.Pos = mul(MVPMatrix, p);
+  return o;
+};
+```
+To recreate the image in the Federgraph application you can do this:
+
+- Start the Federgraph app (from tile in start menu).
+- Bring up the *Shader Edit* form with button **SE**.
+- Paste the code above into the Memo.
+- Press button **VS Save**.
+- Press button **VS Compile**.
+- Press button **VS Update**.
+- Play with the colors (color scheme and texture parameters).
