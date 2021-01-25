@@ -18,7 +18,7 @@ you see two curves.
 The example has been built on top of example Z13-SchnittKK.
 As a leftover of that example you can still manipulate the position of M1 and M2, but M1 and M2 do not influence the curves you see.
 
-> The data for the chart is computed using an instance of the TRggSchnittKK that is part of the TRggDrawingKK class.
+> The data for the chart is computed using an instance of TRggSchnittKK that is part of the TRggDrawingKK class.
 
 ```delphi
   TRggDrawingKK = class(TRggDrawing)
@@ -32,8 +32,8 @@ As a leftover of that example you can still manipulate the position of M1 and M2
 ## Home work
 
 - Find the TRggDrawingKK class in the library unit.
-- Look at how the data for the chart is computed in TRggDrawingZ20.
+- Look at how the data for the Chart is computed in TRggDrawingZ20.
 - Play with Parameter Abstand (distance).
 - Interpret the Chart curves for distance = 0.
-- Convince yourself that the parameter Range should not be negative.
+- Convince yourself that Parameter Range should not be negative.
 - Remove all unnecessary stuff.

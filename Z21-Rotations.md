@@ -53,12 +53,10 @@ In the meantime you should be glad that you can safely skip the example.
 
 Study the next example and be done.
 
-( Ignore my advise if you want to dig deeper into the mud than necessary. )
-
-( Do you have a better test? )
-
-( What kind of home work should I have suggested? )
+( Ignore my advise if you want to dig deeper into the mud than necessary.
+Do you have a better test?
+What kind of home work should I have suggested? )
 
 You could look up the term **Euler angles** on Wikipedia.
 I have been very sloppy in my wording in this wiki topic.
-I am actually using Tait-Bryan angles instead of Proper Euler angles.
+I am actually using Tait-Bryan angles instead of Proper Euler angles, find out.
