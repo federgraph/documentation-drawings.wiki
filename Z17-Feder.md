@@ -29,12 +29,13 @@ In German language it has two meanings.
 
 Spring in English language also has two meanings, at least.
 
-Spring in the domain of software development is something completely different.
-And you don't even know whether I am thinking of java development or Delphi development.
-I can assure you the my Feder has nothing to do with the Apache project logo.
+Spring in the domain of software development is something completely different,
+and you don't even know whether I am thinking of java development or Delphi development.
+Further, I can assure you that *my Feder* has nothing to do with the Feder in the Apache project logo.
 
-A Feder is simply a **Maschinenbauelement**.
-You know that there are three basic mechanical elements: Feder, Masse, Dämpfung.
+> A Feder is simply a **Maschinenbauelement**.
+
+There are three basic mechanical elements: Feder, Masse, Dämpfung.
 In electric circuits the equivalent would be: Inductivity, Capacity, Resistance.
 
-> Give me one reason why I should not have some consistency in my terminology.
+Give me one reason why I should not have some consistency in my terminology.

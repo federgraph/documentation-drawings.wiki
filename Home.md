@@ -187,6 +187,6 @@ I assume that you have the *computation* ready and will do this:
 I myself have also work to do:
 Convert the two big folders filled with handmade drawings and related computations, from the Eighties.
 The result of my *home work* will not be published here.
-But I will probably merge then improvements of the *library* code.
+But I will probably merge the improvements of the *library* code.
 
 Please note that I am slow, and you may be much faster!
