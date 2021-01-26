@@ -50,9 +50,49 @@ find out why.
 
 To create a new drawing you start with declaring and creating drawing elements, in code.
 
-The coordinates of a basic point element are stored in a new type
-that is a union of a 3D point (TPoint3D) and a 2D point (TPointF).
-This makes the whole design special, right from the start.
+Points are drawn as a circle with a small radius.
+The basic point element is a **TRggCircle**:
+
+```delphi
+  TRggCircle = class(TRggElement)
+  private
+    FRadius: single;
+    procedure SetRadius(const Value: single);
+  protected
+    property Radius: single read FRadius write SetRadius;
+  public
+    OriginalCenter: TRggPoint3D;
+    Center: TRggPoint3D;
+    class var
+      Matrix: TMatrix3D;
+
+    constructor Create; overload;
+    constructor Create(ACaption: string); overload;
+
+    procedure Save;
+    procedure Reset;
+    procedure Transform; override;
+    procedure TransformI;
+    procedure WriteCode(ML: TStrings);
+
+    procedure Draw(g: TCanvas); override;
+
+    procedure Param1(Delta: single); override;
+    procedure Param2(Delta: single); override;
+    procedure Param3(Delta: single); override;
+
+    procedure Param1I(Delta: single);
+    procedure Param2I(Delta: single);
+
+    function IsEqual(B: TRggCircle): Boolean;
+    function CompareZ(Q: TRggCircle): Integer;
+
+    class function Compare(const Left, Right: TRggCircle): Integer;
+  end;
+```
+
+It stores original and transformed coordinates of the point.
+The special type used to store coordinates (TRggPoint3D) is a union of a 3D point (TPoint3D) and a 2D point (TPointF):
 
 ```delphi
   TRggPoint3D = record
@@ -79,29 +119,51 @@ This makes the whole design special, right from the start.
   TRggPoly = array of TRggPoint3D;
 ```
 
-- A drawing represents a computation to be documented.
-- A drawing is assembled from reusable elements.
-- Elements know how to draw themselves to a 2D canvas.
-- All elements have a name which is shown by default.
-- There are point and line elements to begin with.
-- A point element is the most basic element. It is drawn as a circle with a small radius.
-- A line element will reference two point elements.
-- There is a big circle element.
-- There is a polyline element.
-- You can create missing elements as needed.
-- Later you can add the new elements to the library.
+A line element will reference two point elements:
+
+```delphi
+  TRggLine = class(TRggElement)
+  private
+    function GetLength: single;
+  public
+    Point1: TRggCircle;
+    Point2: TRggCircle;
+
+    constructor Create(ACaption: string = '');
+
+    // ...
+
+    procedure Draw(g: TCanvas); override;
+    procedure Param1(Delta: single); override;
+    procedure Param2(Delta: single); override;
+    function V2: TPointF;
+    function V3: TPoint3D;
+
+    { compare two lines, see which is above the other }
+    class function Compare(const Left, Right: TRggLine): Integer;
+
+    property LineLength: single read GetLength;
+  end;
+```
 
 An element has 2 or 3 parameters, the value of which can be changed with the mouse wheel.
 This is very important. You can change the drawing, the model.
 The drawing is interactive because of the parameters of key elements.
 
+- Elements know how to draw themselves to a 2D canvas.
+- All elements have a name which is shown by default.
+- A drawing represents a computation to be documented.
+- A drawing is assembled from reusable elements.
+- There is a big circle element.
+- There is a polyline element.
+- You can create missing elements as needed.
+- Later you can add the new elements to the library.
 - Each element can be selected for manipulation via an item in a list view or list box.
 - The typical number of elements in a drawing is expected to be less than 30.
 - The drawing can be reset to its initial state via a button.
 
 Not only can you change the model, the documentation drawing project supports view transformations.
 
-- A point element stores original and transformed versions of itself.
 - Endless rotations around 3 axis are supported.
 - 3D Rotations can be enabled for a drawing if it makes sense.
 - Rotations are incremental.
@@ -123,17 +185,15 @@ If you only want one drawing, then you can put this drawing as the only drawing 
 The list view of available drawings can be removed from the UI with a conditional define in FormDrawing.
 
 I have created the documentation drawing code as part of the RiggVar project which is available in FMX, VCL, and LCL flavors.
-The FMX version is very similar.
-You should look for the VLC or LCL version in the corresponding RiggVar repositories.
 
 I don't know how to do hdpi scaling properly in VCL or LCL.
 The good thing here is that at least I have a good solution for FMX.
 
 The FMX TCanvas does antialiasing out of the box.
 
-I assume a situation where you have optimized drawing code for your most important drawings already,
+Assume a situation where you have optimized drawing code for your most important drawings already,
 and it is *just* that not many users know which element is which.
-The good thing here is that you may be able to build a *documentation drawing sibling* very quick.
+The good thing here would be that you should be able to build a *documentation drawing*  version of the drawing very quick.
 
 Students see drawings - together with computations - all the time,
 in the text books of mathematics or physics classes.
@@ -189,4 +249,7 @@ Convert the two big folders filled with handmade drawings and related computatio
 The result of my *home work* will not be published here.
 But I will probably merge the improvements of the *library* code.
 
-Please note that I am slow, and you may be much faster!
+I would like to see the examples in typescript, C# and Swift.
+Please note that I am slow and you may be much faster.
+
+> And I think we need a TRggArrow element that looks like vector.

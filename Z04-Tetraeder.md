@@ -16,5 +16,12 @@ I have enabled rotations and line sorting, see code:
 
 ## Home work
 
-Compare the Tetraeder example to the Viereck example,
-then imagine how cool it would be to have the Logo example in 3D as well (Z05).
+- Check the coordinate system.
+- Do we use a left handed or right handed system?
+- Appear A0 and B0 in the expected position?
+- Swap A0 and B0.
+
+> There should be an extra topic on the coordinate system used.
+
+- Compare the Tetraeder example to the Viereck example,
+- Imagine how cool it would be to have the Logo example in 3D as well (Z05).
