@@ -21,7 +21,7 @@ I have enabled rotations and line sorting, see code:
 - Appear A0 and B0 in the expected position?
 - Swap A0 and B0.
 
-> There should be an extra topic on the coordinate system used.
+> There should be an extra topic about the coordinate system.
 
 - Compare the Tetraeder example to the Viereck example,
 - Imagine how cool it would be to have the Logo example in 3D as well (Z05).

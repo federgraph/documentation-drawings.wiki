@@ -5,7 +5,7 @@
 You can use the big arc element as a replacement for the hardware compasses (Zirkel) that I used when I was younger.
 
 ```delphi
- Arc := TRggBigArc.Create('C');
+  Arc := TRggBigArc.Create('C');
   Arc.Point1 := A;
   Arc.Point2 := B;
   Arc.StrokeThickness := 1;

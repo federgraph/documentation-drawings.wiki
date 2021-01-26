@@ -18,7 +18,7 @@ Before using Atan or Atan2 functions in your own code it helps to make yourself 
 or what the difference between them is.
 This can be done interactively in a documentation drawing.
 
-The Atan and Atan2 function are a built in function from unit System.Math.
+The Atan and Atan2 functions are a built in function from unit System.Math.
 Documentation drawings were created to test my very own functions,
 but can be used to test built in functions too.
 
@@ -100,3 +100,5 @@ To recreate the image in the Federgraph application you can do this:
 - Press button **VS Compile**.
 - Press button **VS Update**.
 - Play with the colors (color scheme and texture parameters).
+
+> But is easier to test out Atan2 in a 2D documentation drawing.

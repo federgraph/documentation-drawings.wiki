@@ -8,4 +8,4 @@ A Federgraph example is mandatory.
 - Then select Circle D and drag it around with the mouse.
 
 An explanation is not given, this is *just for fun*.
-You can read more about Federgraph project on the Federgraph.de website.
+You can read more about the Federgraph project on the Federgraph.de website.

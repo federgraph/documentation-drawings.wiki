@@ -141,7 +141,7 @@ Press Esc key to reset the drawing.
 ```
 
 I use a tool to convert help text taken from a text editor into code that fills a TStringList.
-Below you an see how the help text is initialized in the samples.
+Below you can see how the help text is initialized in the samples.
 
 ```delphi
 type

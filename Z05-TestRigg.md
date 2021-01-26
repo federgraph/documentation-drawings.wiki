@@ -8,7 +8,7 @@ It helps to see the element captions, to know which element is which.
 
 ## Home Work
 
-Find the **Trimm420** application on the Windows Store.
+Find the **Trimm420** application in the Windows Store.
 It uses a live graph based on this example.
 It also has a FormDrawing with the documentation drawings,
 as explained in the readme of the RiggVar-RG38 repository.

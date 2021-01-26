@@ -1,4 +1,4 @@
-This a 3D example with two lines.
+This is a 3D example with two lines.
 
 - Which line is on top of the other may change as you rotate the drawing in 3D space.
 - There is a boolean property in the drawing class which controls whether the elements will be sorted before drawing to the canvas.
