@@ -18,7 +18,7 @@ So what should the name of the project be?
 
 - It is not a component library.
 - It is not RAD (Rapid Application Development).
-- Is does not have any design time features.
+- It does not have any design time features.
 - You do not have to build packages.
 - It is not hosting your drawings in a database on the web.
 
@@ -221,7 +221,7 @@ as if previous incremental rotations had happend around the new fix point.
 
 An item in the list view of elements, from which you select the current element to manipulate,
 may not give enough information about the element it represents.
-It may not be clear enough which elements are the key elements that the user is supposed to change.
+It may not be clear enough which elements are the key elements the user is supposed to change.
 There are computed elements which can be selected while it does not make much sense to do so.
 The computation that runs when you change a parameter may override the change just made.
 I tried to indent unimportant elements, but I do not filter them out.
@@ -252,4 +252,4 @@ But I will probably merge the improvements of the *library* code.
 I would like to see the examples in typescript, C# and Swift.
 Please note that I am slow and you may be much faster.
 
-> And I think we need a TRggArrow element that looks like vector.
+> And I think we need a TRggArrow element that looks like a vector.

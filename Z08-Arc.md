@@ -22,7 +22,7 @@ Examine the code:
 You need to hold on to the object reference of an element if you want to use it in a computation.
 But this drawing does not do any computations.
 
-You may want to change the position where the *arc itself* and / or the *caption of the arc* are displayed
+You may want to change the position where the *arc itself* or the *caption of the arc* is displayed
 before you make a screenshot for some static documentation like this wiki page.
 
 ## Home work
