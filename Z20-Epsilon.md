@@ -7,13 +7,60 @@ It is a test for the **TSchnittKK** class.
 
 Specifically, it tests a scenario where the center points of two circles with the same radius are almost identical.
 The distance between them can be as small as Epsilon - a small value used when comparing two floating point values.
+Position of center point 1 (MittelPunkt1) does not change while center point 2 (Mittelpunkt2) is moved along a linear path.
+MittelPunkt2 will come close to MittelPunkt1.
+
+I compute the intersections and monitor intersection point 1(SchnittPunkt1).
+- x value is plotted in ChartX
+- y value in plotted in ChartY
+
+```delphi
+procedure TRggDrawingZ20.Compute;
+var
+  i: Integer;
+  k: single;
+  P: TPoint3D;
+  Range: single;
+  StartValue: single;
+begin
+  SKK.SchnittEbene := seXY;
+  SKK.Radius1 := 300;
+  SKK.Radius2 := 300;
+  SKK.MittelPunkt1 := M1.Center.C;
+  SKK.MittelPunkt2 := M2.Center.C;
+  S1.Center.C := SKK.SchnittPunkt1;
+  S2.Center.C := SKK.SchnittPunkt2;
+
+  Bem.Text := 'Bemerkung: ' + SKK.Bemerkung;
+
+  SKK.MittelPunkt1 := TPoint3D.Zero;
+  SKK.SchnittEbene := seXY;
+  SKK.Radius1 := ParamR.RelativeValue;
+  SKK.Radius2 := SKK.Radius1;
+
+  Range := ParamR.RelativeValue;
+  StartValue := -Range * 0.5;
+  P.X := StartValue;
+  P.Y := ParamA.RelativeValue;
+  P.Z := 0;
+
+  k := Range / ChartX.Count;
+  for i := 0 to ChartX.Count do
+  begin
+    P.X := StartValue + i * k;
+    SKK.MittelPunkt2 := P;
+    ChartX.Poly[i] := SKK.SchnittPunkt1.X;
+    ChartY.Poly[i] := SKK.SchnittPunkt1.Y;
+  end;
+  ChartX.LookForYMinMax;
+  ChartY.LookForYMinMax;
+
+  ParamA.Text := Format('Param A = %.2f', [ParamA.RelativeValue]);
+  ParamR.Text := Format('Param R = %.2f', [ParamR.RelativeValue]);
+end;
+```
 
 I hope that explains the name of the example.
-
-I compute the intersection points and monitor SchnittPunkt 1.
-The x value is plotted in one of the Chart elements,
-the y value in the other Chart element,
-you see two curves.
 
 The example has been built on top of example Z13-SchnittKK.
 As a leftover of that example you can still manipulate the position of M1 and M2, but M1 and M2 do not influence the curves you see.
