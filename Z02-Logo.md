@@ -4,7 +4,7 @@
 
 As you can see in method **InitDefaultPos** I have carefully crafted the perfect positions for the points.
 
-```
+```Delphi
 // setup of coordinates for the RiggVar logo.
 procedure TRggDrawingZ02.InitDefaultPos;
 var
