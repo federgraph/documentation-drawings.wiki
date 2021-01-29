@@ -10,7 +10,7 @@ The distance between them can be as small as Epsilon - a small value used when c
 Position of center point 1 (MittelPunkt1) does not change while center point 2 (Mittelpunkt2) is moved along a linear path.
 MittelPunkt2 will come close to MittelPunkt1.
 
-I compute the intersections and monitor intersection point 1(SchnittPunkt1).
+I compute the intersections and monitor intersection point 1 (SchnittPunkt1).
 - x value is plotted in ChartX
 - y value in plotted in ChartY
 
