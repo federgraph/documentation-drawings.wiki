@@ -1,24 +1,25 @@
 ﻿The template drawing may change but the intention is to keep the screenshot valid.
 
-The yellow line line is the visual for the Param element.
+The yellow line is the visual for the Param element.
 
 ![screenshot of drawing Z24](https://github.com/federgraph/documentation-drawings/blob/main/images/Z24-Template.png)
 
-You change the length of the blue line by scrolling the mouse wheel while Param is selected.
+You can change the length of the blue line by scrolling the mouse wheel while Param Test is selected.
 The blue line (actually color navy) on top of the yellow background line can be shorter (for smaller values) or longer (for bigger values).
-What that means in terms of the actual value depends on the *scaling* factor and *offset* value.
+What that means in terms of the actual value depends on the *scaling* factor and *offset*.
 
 - property Scale = scaling factor
 - property BaseValue = offset
 - property ParamValue = actual value
 
-With a typical scroll bar or track bar you would expect the default position of the thumb to be in the middle of the control.
-Here the default position is at the end of the yellow bar.
-The invisible *thumb* position (end of blue line) may extend to the right of the yellow bar.
-I came up with this design quickly and so far I like it.
-I have already refactored the property names (once) but not the visual representation.
+With a typical scroll bar or track bar you would expect the default position of the *thumb* to be in the middle of the control.
 
-I will use the template drawing to explain how to setup a TRggParam instance.
+- Here the default thumb position is at the end of the yellow bar.
+- It may extend to the right of the yellow bar.
+- I have already refactored the property names at least once but not the visual representation.
+- I came up with this design quick and so far I like it.
+
+I will use the *template drawing* Z24 to explain how to setup a TRggParam instance.
 
 ## TRggParam
 
@@ -87,7 +88,7 @@ The content of **Text** is perceived as the Label of the Param.
 **StartPoint** is the position of the element where it is drawn to the canvas (top and left position of element visual).
 
 Property **OriginValue** corresponds to the zero position of the *thumb*.
-- It is the value of the *Origin*, the default position.
+- It is the value of the *Origin*, the default position, probably in the middle of the screen.
 - It is a constant value, equal to the length of the yellow line in pixels.
 - It is the right end of the yellow line in pixels, measured from the start of the yellow line.
 - It should be perceived as the (horizontal) middle of the element.
@@ -139,9 +140,16 @@ begin
 end;
 ```
 
-Watch the Text and the blue line.
-When you scroll to a value of 2 it will be half the length of the yellow line.
-This is because of the way I have set it up.
+## Home work
 
-When you **Reset** the value (with Esc) - the blue line will jump back to BaseValue.
+Select Param Test as the current element.
+Then scroll the mouse wheel, or do the equivalent on a computer without mouse.
+
+> Watch the Text of the Param element and the blue line.
+
+When you scroll to a value of **ParamValue = 2.00** it will be half the length of the yellow line,
+because of the way I have set up properties Scale and BaseValue (offset).
+
+When you **Reset** the value (with Esc) - the blue line will jump back to BaseValue,
+because I have specified this in method InitDefaultPos.
 
