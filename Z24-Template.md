@@ -1,9 +1,28 @@
+﻿The template drawing may change but the intention is to keep the screenshot valid.
+
+The yellow line line is the visual for the Param element.
+
+![screenshot of drawing Z24](https://github.com/federgraph/documentation-drawings/blob/main/images/Z24-Template.png)
+
+You change the length of the blue line by scrolling the mouse wheel while Param is selected.
+The blue line (actually color navy) on top of the yellow background line can be shorter (for smaller values) or longer (for bigger values).
+What that means in terms of the actual value depends on the *scaling* factor and *offset* value.
+
+- property Scale = scaling factor
+- property BaseValue = offset
+- property ParamValue = actual value
+
+With a typical scroll bar or track bar you would expect the default position of the thumb to be in the middle of the control.
+Here the default position is at the end of the yellow bar.
+The invisible *thumb* position (end of blue line) may extend to the right of the yellow bar.
+I came up with this design quickly and so far I like it.
+I have already refactored the property names (once) but not the visual representation.
 
 I will use the template drawing to explain how to setup a TRggParam instance.
 
 ## TRggParam
 
-The visual of the TRggParam element consists two lines and the text.
+The visual of the TRggParam element consists two lines (yellow and navy) and the text below (here in color teal).
 
 ```Delphi
 type
@@ -58,33 +77,33 @@ begin
 end;
 ```
 
-**ParamValue** represents the actual value.
+Property **ParamValue** represents the actual value.
 - Use ParamValue to update the Text.
 - Use ParamValue in the computations.
 
-The context of **Text** is perceived as the Label of the Param.
+The content of **Text** is perceived as the Label of the Param.
 - You need to update the Text in the compute method of the drawing.
 
-The **StartPoint** is the position of the element where it is drawn to the canvas (top and left position of element visual).
+**StartPoint** is the position of the element where it is drawn to the canvas (top and left position of element visual).
 
-**OriginValue** corresponds to the zero position of the *thumb*.
+Property **OriginValue** corresponds to the zero position of the *thumb*.
 - It is the value of the *Origin*, the default position.
 - It is a constant value, equal to the length of the yellow line in pixels.
 - It is the right end of the yellow line in pixels, measured from the start of the yellow line.
 - It should be perceived as the (horizontal) middle of the element.
 
-**PixelValue** is the value that is changed with the mouse wheel.
+Property **PixelValue** is the value that is changed with the mouse wheel.
 - It is equal to the length of the blue (navy) line in pixels.
 - Most of the time you will NOT set the PixelValue programmatically.
 
-**BaseValue** is the *offset* of the actual value.
+Property **BaseValue** is the *offset* of the actual value.
 - It is the actual value corresponding to OriginValue.
-- ParamValue = BaseValue when PixelValue = OriginalValue.
+- ParamValue = BaseValue when PixelValue = OriginValue.
 - The default value for BaseValue is zero.
 
 ## Example
 
-> ParamValue in ( 2 ... 4 )
+> ParamValue shall be in ( 2 ... 4 )
 
 You have a Param that should start out with the default value of 3.
 And you want to change the value with the mouse wheel between 2 and 4.
@@ -116,14 +135,13 @@ procedure TRggDrawingZ24.InitDefaultPos;
 begin
   { When reset button is clicked: }
   Param.ParamValue := 3;
+//  Param.ParamValue := Param.BaseValue;
 end;
 ```
 
-Watch the Text to see the value.
-When you scroll to a value of 2 it will be half the length of the yellow line. 
+Watch the Text and the blue line.
+When you scroll to a value of 2 it will be half the length of the yellow line.
+This is because of the way I have set it up.
 
-When you reset the value the blue line will jump back as expected.
-
-Note that at this time of writing I have not implemented any constraints on the value (Minimum and Maximum).
-
+When you **Reset** the value (with Esc) - the blue line will jump back to BaseValue.
 
