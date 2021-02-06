@@ -5,7 +5,7 @@ The yellow line is the visual for the Param element.
 ![screenshot of drawing Z24](https://github.com/federgraph/documentation-drawings/blob/main/images/Z24-Template.png)
 
 You can change the length of the blue line by scrolling the mouse wheel while Param Test is selected.
-The blue line (actually color navy) on top of the yellow background line can be shorter (for smaller values) or longer (for bigger values).
+The blue line on top of the yellow background line can be shorter (for smaller values) or longer (for bigger values).
 What that means in terms of the actual value depends on the *scaling* factor and *offset*.
 
 - property Scale = scaling factor
@@ -23,7 +23,7 @@ I will use the *template drawing* Z24 to explain how to setup a TRggParam instan
 
 ## TRggParam
 
-The visual of the TRggParam element consists two lines (yellow and navy) and the text below (here in color teal).
+The visual of the TRggParam element consists two lines (yellow and blue) and the text below (here in color teal).
 
 ```Delphi
 type
@@ -94,7 +94,7 @@ Property **OriginValue** corresponds to the zero position of the *thumb*.
 - It should be perceived as the (horizontal) middle of the element.
 
 Property **PixelValue** is the value that is changed with the mouse wheel.
-- It is equal to the length of the blue (navy) line in pixels.
+- It is equal to the length of the blue line in pixels.
 - Most of the time you will NOT set the PixelValue programmatically.
 
 Property **BaseValue** is the *offset* of the actual value.
@@ -118,7 +118,8 @@ the length of the blue line will change to reflect the actual value of the param
 constructor TRggDrawingZ24.Create;
 begin
   Param := TRggParam.Create;
-  Param.Caption := 'Input';
+  Param.Caption := 'Test';
+//  Param.OriginValue := 200;
   Param.StrokeColor := TRggColors.Teal;
   Param.StartPoint.Y := 2 * Raster;
   Param.BaseValue := 3;

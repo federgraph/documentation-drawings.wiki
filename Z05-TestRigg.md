@@ -1,6 +1,6 @@
-﻿![screenshot of drawing Z05](https://github.com/federgraph/documentation-drawings/blob/main/images/Z05-TestRigg.png)
+﻿Explore the code and compare it to the Tetraeder example.
 
-Explore the code and compare it to the Tetraeder example.
+![screenshot of drawing Z05](https://github.com/federgraph/documentation-drawings/blob/main/images/Z05-TestRigg.png)
 
 I created the documentation drawings in order to do the documentation for the RiggVar project alias Trimm 420,
 in which the Rigg can be manipulated interactively.

@@ -5,7 +5,7 @@ Here it is the first sample that uses **Param** elements.
 
 The idea is - as always - that you select a parameter (element) from the list and change it interactively.
 In the image below the selected element is **Param Force F** and it is displayed as a yellow bar.
-If you look hard you can see a blue line (color navy) on top of it, which represents the current value.
+If you look hard you can see a blue line on top of it, which represents the current value.
 
 Note that the length of this *thin blue line* in front of the *thick yellow line* will change
 as the value of the current parameter element changes.
